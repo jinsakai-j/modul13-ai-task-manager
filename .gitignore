@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.agents/
+.claude/
+.cursor/
+.devin/
+AGENTS.md
+.DS_Store
